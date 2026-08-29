@@ -1,0 +1,29 @@
+<html>
+	<head>
+		<title></title>
+	</head>
+	<body>
+		<table th:object="${user}" border="1" style="border-collapse: collapse">
+			<tr>
+				<th>name</th>
+				<th>age</th>
+				<th>email</th>
+				<th>password</th>
+				
+			</tr>
+			<tr>
+				<td th:text="*{name}"></td>
+				<td th:text="*{age}"></td>
+				<td th:text="*{practiceEmail}"></td>
+				<td th:text="*{password}"></td>
+				
+			</tr>
+			
+							
+						
+			
+			
+		</table>
+	</body>
+	</html>
+	

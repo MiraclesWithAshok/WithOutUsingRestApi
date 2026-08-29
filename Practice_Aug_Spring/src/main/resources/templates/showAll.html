@@ -1,0 +1,28 @@
+<html>
+	<head>
+		<title></title>
+	</head>
+	<body>
+		<table border="1" style="border-collapse:collapse" >
+			<tr>
+				<th>name</th>
+				<th>age</th>
+				<th>email</th>
+				<th>password</th>
+				
+			</tr>
+			<tr th:each="all: ${allUsers}">
+				<td th:text="${all.name}"></td>
+				<td th:text="${all.age}"></td>
+				<td th:text="${all.practiceEmail}"></td>
+				<td th:text="${all.password}"></td>
+				
+			</tr>
+			
+							
+						
+			
+			
+		</table>
+	</body>
+	</html>

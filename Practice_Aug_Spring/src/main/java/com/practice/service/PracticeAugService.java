@@ -1,0 +1,35 @@
+package com.practice.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.practice.DAO.PracticeAugDAO;
+import com.practice.entity.PracticeAug;
+
+@Service
+public class PracticeAugService {
+
+	@Autowired
+	PracticeAugDAO practiceAugDAO;
+	public void savingTheData(PracticeAug practiceAug) {
+		practiceAugDAO.savesTheData(practiceAug);
+	}
+		public List<PracticeAug> fetchingAllUsers(){
+			return practiceAugDAO.fetchsAllUsers();
+			
+		}
+		public PracticeAug findingByuserbasedOnPrimaryKey(int num) {
+			return practiceAugDAO.findsByuserbasedOnPrimaryKey(num);
+		}
+		public PracticeAug findingByuserbasedOnCustomField(String name) {
+			return practiceAugDAO.findsByuserbasedOnCustomfield(name);
+		}
+		public List<PracticeAug> findingByuserbasedOnCustomFields(String name,int age) {
+			return practiceAugDAO.findsByuserbasedOnCustomfields(name,age);
+		}
+		
+		
+		
+}
