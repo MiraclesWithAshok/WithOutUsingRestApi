@@ -23,7 +23,7 @@ import lombok.Setter;
 public class PracticeAug {
 	@Id
 	@GeneratedValue(strategy=GenerationType.IDENTITY)
-	private int id;
+	private Integer id;
 	
 	@Column(unique=true)
 	private String practiceEmail;
